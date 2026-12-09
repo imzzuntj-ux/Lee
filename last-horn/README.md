@@ -1,0 +1,2 @@
+# THE LAST HORN — First Journey v0.1
+Hardcore third-person WebGL prototype. Three.js r128 and GLTFLoader via CDN. Original rigged rhino split into 12 binary chunks (reassembled in browser). Three memory-stone encounters, boss, upgrades, local progression. Full five-zone campaign is not implemented.
